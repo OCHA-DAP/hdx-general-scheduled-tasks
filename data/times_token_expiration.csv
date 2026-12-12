@@ -5129,3 +5129,7 @@ TIMESTAMP,DURATION IN MS,DESCRIPTION
 2026-12-11T11:18:09.565691,1060,2 days check - URL https://data.humdata.org/api/3/action/notify_users_about_api_token_expiration
 2026-12-11T11:18:10.791163,1122,7 days check - URL https://dev.data-humdata-org.ahconu.org/api/3/action/notify_users_about_api_token_expiration
 2026-12-11T11:18:11.590251,799,2 days check - URL https://dev.data-humdata-org.ahconu.org/api/3/action/notify_users_about_api_token_expiration
+2026-12-12T11:15:39.401741,369,7 days check - URL https://data.humdata.org/api/3/action/notify_users_about_api_token_expiration
+2026-12-12T11:15:40.265337,863,2 days check - URL https://data.humdata.org/api/3/action/notify_users_about_api_token_expiration
+2026-12-12T11:15:40.725201,329,7 days check - URL https://dev.data-humdata-org.ahconu.org/api/3/action/notify_users_about_api_token_expiration
+2026-12-12T11:15:41.056138,331,2 days check - URL https://dev.data-humdata-org.ahconu.org/api/3/action/notify_users_about_api_token_expiration
